@@ -77,29 +77,59 @@
 </head>
 <body>
 
-    <div class="top-bar">
-    <select id="region-select">
-      <option value="world">Весь мир</option>
-      <option value="russia">Россия</option>
-      <option value="china">Китай</option>
-      <option value="usa">США</option>
-      </select>
-
 <select id="sort-select">
   <option value="rank-asc">По месту в рейтинге (1-300)</option>
   <option value="alpha-asc">По алфавиту (А–Я)</option>
   <option value="pop-asc">По населению (по возрастанию)</option>
 </select>
 
-<select id="year-select">
-    <option value="2026">2026 год</option>
-    <option value="2025">2025 год</option>
-    <option value="2024">2024 год</option>
-    <option value="2023">2023 год</option>
-    <option value="2022">2022 год</option>
-    <option value="2021">2021 год</option>
-</select>
-    </div>
+    <div class="dropdown">
+  <button class="dropbtn" type="button">2026 год ▼</button>
+  <div class="dropdown-content">
+    <a href="index.html">2026 год</a>
+    <a href="world-2025.html">2025 год</a>
+    <a href="world-2024.html">2024 год</a>
+    <a href="world-2023.html">2023 год</a>
+    <a href="world-2022.html">2022 год</a>
+    <a href="world-2021.html">2021 год</a>
+  </div>
+</div>
+
+<div class="dropdown">
+  <button class="dropbtn" type="button">2026 год ▼</button>
+  <div class="dropdown-content">
+    <a href="russia-2026.html">2026 год</a>
+    <a href="russia-2025.html">2025 год</a>
+    <a href="russia-2024.html">2024 год</a>
+    <a href="russia-2023.html">2023 год</a>
+    <a href="russia-2022.html">2022 год</a>
+    <a href="russia-2021.html">2021 год</a>
+  </div>
+</div>
+
+<div class="dropdown">
+  <button class="dropbtn" type="button">2024 год ▼</button>
+  <div class="dropdown-content">
+    <a href="china-2024.html?year=2026">2026 год</a>
+    <a href="china-2024.html?year=2025">2025 год</a>
+    <a href="china-2024.html">2024 год</a>
+    <a href="china-2024.html?year=2023">2023 год</a>
+    <a href="china-2024.html?year=2022">2022 год</a>
+    <a href="china-2024.html?year=2021">2021 год</a>
+  </div>
+</div>
+
+<div class="dropdown">
+  <button class="dropbtn" type="button">2024 год ▼</button>
+  <div class="dropdown-content">
+    <a href="usa-2024.html?year=2026">2026 год</a>
+    <a href="usa-2024.html?year=2025">2025 год</a>
+    <a href="usa-2024.html">2024 год</a>
+    <a href="usa-2024.html?year=2023">2023 год</a>
+    <a href="usa-2024.html?year=2022">2022 год</a>
+    <a href="usa-2024.html?year=2021">2021 год</a>
+  </div>
+</div>
 
     <input type="text" id="search-input" placeholder="Введите город или страну...">
 
