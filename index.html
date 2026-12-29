@@ -60,6 +60,52 @@
   z-index: 100;
 }
 
+        .top-bar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropbtn {
+  padding: 6px 12px;
+  font-size: 14px;
+  font-family: inherit;
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #767676;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+  min-width: 140px;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  z-index: 100;
+}
+.dropdown-content a {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+}
+.dropdown-content a:hover {
+  background-color: #f0f0f0;
+}
+.dropdown.open .dropdown-content {
+  display: block;
+}
+
     </style>
         <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
@@ -6324,6 +6370,23 @@ select.addEventListener("change", updateList);
 
 updateList();
     </script>
+
+    <script>
+  document.querySelectorAll('.dropbtn').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      const parent = this.parentElement;
+      document.querySelectorAll('.dropdown').forEach(d => {
+        if (d !== parent) d.classList.remove('open');
+      });
+      parent.classList.toggle('open');
+    });
+  });
+
+  document.addEventListener('click', () => {
+    document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('open'));
+  });
+</script>
 
 </body>
 </html>
